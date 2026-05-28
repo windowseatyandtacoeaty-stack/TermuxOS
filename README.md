@@ -56,6 +56,11 @@ Once TermuxOS is running, use the GUI to navigate between apps:
 2. **Store** - Browse and install apps
 3. **Settings** - Configure your system
 
+## Community
+
+Join our Discord community to discuss, share ideas, and get support:
+🔗 [Discord Community](https://discord.gg/NrdMBPphQA)
+
 ## Support
 
 For issues or updates, visit: https://github.com/windowseatyandtacoeaty-stack/TermuxOS
