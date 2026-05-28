@@ -1,0 +1,54 @@
+#!/bin/bash
+# TermuxStore - App Installation Manager with GUI
+# Requires: Termux:API, Termux:GUI
+
+script=$(cat <<'EOF'
+import json
+
+result = {
+    "version": "1.0",
+    "type": "vbox",
+    "children": [
+        {
+            "type": "text",
+            "text": "TermuxStore",
+            "textSize": 20,
+            "textStyle": "bold"
+        },
+        {
+            "type": "text",
+            "text": "Application Store"
+        },
+        {
+            "type": "button",
+            "id": "browse",
+            "text": "Browse Apps"
+        },
+        {
+            "type": "button",
+            "id": "installed",
+            "text": "Installed Apps"
+        },
+        {
+            "type": "button",
+            "id": "updates",
+            "text": "Check Updates"
+        },
+        {
+            "type": "button",
+            "id": "search",
+            "text": "Search Apps"
+        },
+        {
+            "type": "button",
+            "id": "back",
+            "text": "Back"
+        }
+    ]
+}
+
+print(json.dumps(result))
+EOF
+)
+
+python3 -c "$script"
