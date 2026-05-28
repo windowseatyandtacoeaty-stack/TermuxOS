@@ -2,6 +2,12 @@
 
 TermuxOS is a modular operating system for Termux with a graphical interface.
 
+---
+
+### 🟢 Beta 2 <span style="color:green">**underway**</span>!
+
+---
+
 ## Requirements
 
 All apps must be installed from **F-Droid**:
